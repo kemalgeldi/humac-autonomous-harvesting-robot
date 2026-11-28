@@ -27,5 +27,3 @@ GPS metadata removal does not alter text already visible inside a photograph or 
 The publication videos are approximately 10.4 MiB and 8.7 MiB. Both fit in a normal Git repository and are below GitHub's 25 MiB per-file browser-upload limit and 100 MiB Git limit. Git LFS is unnecessary for this media set. See [GitHub file-upload limits](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
 
 The README uses JPG previews linked to MP4 files. It does not depend on inline HTML video playback. GitHub comment/issue video attachments have separate limits from tracked repository files, so a repository MP4 link is used here. [GitHub attachment documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files)
-
-[manifest.json](../media/manifest.json) records exact file sizes, approximate source durations, codec and audio status.
